@@ -1,16 +1,15 @@
-## Hi there 👋
+<p align="center">
+  <img src="./assets/banner.png" alt="Banner" width="100%" />
+</p>
 
-<!--
-**jailenemaria-art/jailenemaria-art** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+#   🌹🌹🌹🌹🌹🌹🌹🌹 i am Jailene Teles 🌹🌹🌹🌹🌹🌹🌹🌹
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* 19 , acadêmica de ADS ✨
+
+
+![Python](https://img.shields.io/badge/Python-8A2BE2?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-6A5ACD?style=for-the-badge&logo=openjdk&logoColor=white)
+![Git](https://img.shields.io/badge/Git-9370DB?style=for-the-badge&logo=git&logoColor=white)
+
+</div>
